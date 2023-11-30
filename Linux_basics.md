@@ -9,4 +9,4 @@ find ./ -type f -name '*.trc' -mtime +5 -exec rm -f {} \;
 # last reboot
 last reboot
 # AWK replace in file.txt from line 100 to line 200
-awk 'NR>=100 && NR<=200{sub("<PATTREN>","<NEWSTRING>")} 1' file.txt > tmp && mv tmp file.txt
+awk 'NR>=100 && NR<=200{sub("PATTREN","NEWSTRING")} 1' file.txt > tmp && mv tmp file.txt
