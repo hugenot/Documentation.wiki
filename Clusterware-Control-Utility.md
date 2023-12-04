@@ -4,8 +4,7 @@ Do not use CRSCTL commands on Oracle entities (such as resources, resource types
 
 $GRID_HOME/bin/crsctl stop crs<br />
 $GRID_HOME/bin/crsctl start crs<br />
-<br />
-
+# check and status
 crsctl status resource<br />
 crsctl stat res -t (-t display the output in tabular form.)<br />
 <br />
