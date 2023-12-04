@@ -1,4 +1,4 @@
-Use SRVCTL commands to add, remove, start, stop, modify, enable, and disable a number of entities, such as Databases, instances, listeners, SCAN listeners, services, grid naming Service (GNS), and Oracle ASM. Clusterware Control Utility (CRSCTL): It is used to managed oracle clusterware resources and components
+Use SRVCTL commands to add, remove, start, stop, modify, enable, and disable a number of entities, such as Databases, instances, listeners, SCAN listeners, services, grid naming Service (GNS), and Oracle ASM. Clusterware Control Utility ([CRSCTL](https://github.com/hugenot/Documentation/wiki/Clusterware-Control-Utility)): It is used to managed oracle clusterware resources and components
 
 # check status and configurations
 srvctl status database -d`<DATABASE>`<br />
